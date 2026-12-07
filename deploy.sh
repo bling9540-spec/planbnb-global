@@ -1,5 +1,8 @@
 #!/usr/bin/env bash
-# 3번 구글폼 → GitHub Pages 배포 (저장소 bling9540-spec/planbnb-global 이 이미 있어야 함)
+# 3번 구글폼 → GitHub Pages 배포 (저장소 bling9540-spec/planbnb-global)
+# GitHub Pages 소스가 main /docs 로 설정되어 있으므로, 루트의 배포본을 docs/ 로 복사한 뒤 푸시한다.
+#   - 사이트 원본(수정은 여기서): index.html, ko/, articles/, assets/, sitemap.xml, robots.txt, .nojekyll, google*.html
+#   - docs/ 는 배포용 사본이다. 직접 고치지 말고 이 스크립트로 동기화한다.
 # 사용: bash /workspace/planbnb-global-pages/deploy.sh
 set -euo pipefail
 REPO=bling9540-spec/planbnb-global
@@ -11,38 +14,41 @@ if ! gh repo view "$REPO" >/dev/null 2>&1; then
   echo "저장소 $REPO 가 없습니다. GitHub에서 빈 공개 저장소를 먼저 만들어 주세요." >&2
   exit 2
 fi
-gh repo view "$REPO" --json name,visibility,defaultBranchRef,description --jq '.'
+gh repo view "$REPO" --json name,visibility,defaultBranchRef --jq '.'
 
-echo "== 2) 푸시 =="
+echo "== 2) docs/ 동기화 (Pages 소스 = main /docs) =="
+mkdir -p docs
+cp -a index.html robots.txt sitemap.xml .nojekyll docs/
+cp -a google*.html docs/ 2>/dev/null || true
+cp -a ko articles assets docs/
+find docs -name '.DS_Store' -delete 2>/dev/null || true
+
+echo "== 3) 푸시 =="
 git remote get-url origin >/dev/null 2>&1 || git remote add origin "https://github.com/$REPO.git"
 git remote set-url origin "https://github.com/$REPO.git"
-git push -u origin main
-
-echo "== 3) GitHub Pages 활성화 =="
-if ! gh api -X POST "/repos/$REPO/pages" \
-      -f build_type=legacy -f 'source[branch]=main' -f 'source[path]=/' 2>/tmp/pages_err; then
-  echo "POST /pages 실패: $(cat /tmp/pages_err)"
-  echo "이미 켜져 있는지 확인:"; gh api "/repos/$REPO/pages" 2>&1 | head -20 || true
-  echo "-> 이 경우 저장소 Settings > Pages 에서 Source: Deploy from a branch / main / (root) 로 직접 켜야 합니다." >&2
+git add -A
+if git diff --cached --quiet; then
+  echo "  변경 없음 — 푸시 생략"
+else
+  git -c user.name="bling9540-spec" -c user.email="bling9540@naver.com" \
+      commit -q -m "Deploy site from docs/ ($(date +%Y-%m-%d\ %H:%M))"
+  git push origin main
 fi
 
-echo "== 4) 빌드 대기 =="
-for i in $(seq 1 30); do
-  st=$(gh api "/repos/$REPO/pages/builds/latest" --jq '.status' 2>/dev/null || echo "unknown")
-  echo "  build: $st"
-  [ "$st" = "built" ] && break
+echo "== 4) Pages 상태 (권한 없으면 404가 정상) =="
+gh api "/repos/$REPO/pages" --jq '{status,html_url,build_type,source}' 2>&1 | head -5 || true
+
+echo "== 5) 빌드 대기·URL 확인 =="
+for i in $(seq 1 12); do
+  code=$(curl -s -o /dev/null -w '%{http_code}' "$BASE/" || echo ERR)
+  echo "  try $i: $code  $BASE/"
+  [ "$code" = "200" ] && break
   sleep 10
 done
-
-echo "== 5) URL 확인 =="
 for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/small-batch-goods-oem.html" \
          "$BASE/ko/guides/kbrand-collab-sourcing.html" \
-         "$BASE/google6027a38653478b7c.html" \
-         "$BASE/articles/k-beauty-lipstick-perfume-devices-sourcing.html" \
-         "$BASE/articles/k-food-health-supplements-wholesale.html" \
-         "$BASE/articles/korea-apparel-phone-cases-brand-sourcing.html" \
-         "$BASE/robots.txt" "$BASE/sitemap.xml"; do
-  code=$(curl -s -o /dev/null -w '%{http_code}' "$u" || echo "ERR")
-  echo "  $code  $u"
+         "$BASE/sitemap.xml" "$BASE/robots.txt" \
+         "$BASE/google6027a38653478b7c.html"; do
+  echo "  $(curl -s -o /dev/null -w '%{http_code}' "$u")  $u"
 done
