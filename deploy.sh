@@ -54,6 +54,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/smarttok-keyring-small-batch.html" \
          "$BASE/ko/guides/powerbank-oem-certification.html" \
          "$BASE/articles/korea-phone-case-small-batch-oem.html" \
+         "$BASE/ko/guides/vietnam-cosmetics-registration-2026.html" \
+         "$BASE/ko/guides/china-vs-vietnam-oem-guide.html" \
+         "$BASE/articles/earpearp-kbrand-collab-wholesale.html" \
          "$BASE/sitemap.xml" "$BASE/robots.txt" \
          "$BASE/google6027a38653478b7c.html"; do
   echo "  $(curl -s -o /dev/null -w '%{http_code}' "$u")  $u"
