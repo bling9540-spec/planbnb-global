@@ -60,6 +60,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/acrylic-keyring-1ea.html" \
          "$BASE/ko/guides/cheering-towel-apparel-small-batch.html" \
          "$BASE/articles/korea-goods-small-batch-oem.html" \
+         "$BASE/ko/guides/vietnam-cosmetics-labeling-pif.html" \
+         "$BASE/ko/guides/1688-china-oem-qc-checklist.html" \
+         "$BASE/articles/korea-cheering-towel-apparel-oem.html" \
          "$BASE/sitemap.xml" "$BASE/robots.txt" \
          "$BASE/google6027a38653478b7c.html"; do
   echo "  $(curl -s -o /dev/null -w '%{http_code}' "$u")  $u"
