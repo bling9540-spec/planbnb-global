@@ -63,6 +63,11 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/vietnam-cosmetics-labeling-pif.html" \
          "$BASE/ko/guides/1688-china-oem-qc-checklist.html" \
          "$BASE/articles/korea-cheering-towel-apparel-oem.html" \
+         "$BASE/ko/guides/vietnam-cosmetics-notification-form.html" \
+         "$BASE/ko/guides/export-voucher-2027-application.html" \
+         "$BASE/articles/k-beauty-vietnam-registration-labeling.html" \
+         "$BASE/assets/guide-vietnam-cosmetics-form.jpg" \
+         "$BASE/assets/guide-export-voucher-2027.jpg" \
          "$BASE/sitemap.xml" "$BASE/robots.txt" \
          "$BASE/google6027a38653478b7c.html"; do
   echo "  $(curl -s -o /dev/null -w '%{http_code}' "$u")  $u"
