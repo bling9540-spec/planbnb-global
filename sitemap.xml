@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bling9540-spec.github.io/planbnb-global/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bling9540-spec.github.io/planbnb-global/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bling9540-spec.github.io/planbnb-global/"/>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://bling9540-spec.github.io/planbnb-global/ko/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bling9540-spec.github.io/planbnb-global/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bling9540-spec.github.io/planbnb-global/"/>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -141,19 +141,37 @@
   </url>
   <url>
     <loc>https://bling9540-spec.github.io/planbnb-global/ko/guides/vietnam-cosmetics-notification-form.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bling9540-spec.github.io/planbnb-global/ko/guides/export-voucher-2027-application.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://bling9540-spec.github.io/planbnb-global/articles/k-beauty-vietnam-registration-labeling.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bling9540-spec.github.io/planbnb-global/ko/guides/lightstick-acrylic-led-oem.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bling9540-spec.github.io/planbnb-global/ko/guides/1688-china-oem-customs-duty-fta.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bling9540-spec.github.io/planbnb-global/articles/k-food-supplement-export-labeling-oem.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
