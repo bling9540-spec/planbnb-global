@@ -69,11 +69,17 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/lightstick-acrylic-led-oem.html" \
          "$BASE/ko/guides/1688-china-oem-customs-duty-fta.html" \
          "$BASE/articles/k-food-supplement-export-labeling-oem.html" \
+         "$BASE/ko/guides/k-beauty-device-oem-certification.html" \
+         "$BASE/ko/guides/goods-packaging-sticker-small-batch.html" \
+         "$BASE/articles/vietnam-apparel-sewn-goods-oem.html" \
          "$BASE/assets/guide-vietnam-cosmetics-form.jpg" \
          "$BASE/assets/guide-export-voucher-2027.jpg" \
          "$BASE/assets/guide-lightstick-oem.jpg" \
          "$BASE/assets/guide-china-customs.jpg" \
          "$BASE/assets/guide-kfood-labeling.jpg" \
+         "$BASE/assets/guide-beauty-device-oem.jpg" \
+         "$BASE/assets/guide-goods-packaging.jpg" \
+         "$BASE/assets/guide-vietnam-sewn-oem.jpg" \
          "$BASE/sitemap.xml" "$BASE/robots.txt" \
          "$BASE/google6027a38653478b7c.html"; do
   echo "  $(curl -s -o /dev/null -w '%{http_code}' "$u")  $u"
