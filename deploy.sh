@@ -72,6 +72,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/k-beauty-device-oem-certification.html" \
          "$BASE/ko/guides/goods-packaging-sticker-small-batch.html" \
          "$BASE/articles/vietnam-apparel-sewn-goods-oem.html" \
+         "$BASE/ko/guides/print-small-batch-posters-banners.html" \
+         "$BASE/ko/guides/smarttok-grip-types-magsafe.html" \
+         "$BASE/articles/korea-merch-bundle-packaging-moq.html" \
          "$BASE/assets/guide-vietnam-cosmetics-form.jpg" \
          "$BASE/assets/guide-export-voucher-2027.jpg" \
          "$BASE/assets/guide-lightstick-oem.jpg" \
@@ -80,6 +83,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/assets/guide-beauty-device-oem.jpg" \
          "$BASE/assets/guide-goods-packaging.jpg" \
          "$BASE/assets/guide-vietnam-sewn-oem.jpg" \
+         "$BASE/assets/guide-print-small-batch.jpg" \
+         "$BASE/assets/guide-smarttok-grip.jpg" \
+         "$BASE/assets/guide-merch-bundle.jpg" \
          "$BASE/sitemap.xml" "$BASE/robots.txt" \
          "$BASE/google6027a38653478b7c.html"; do
   echo "  $(curl -s -o /dev/null -w '%{http_code}' "$u")  $u"
