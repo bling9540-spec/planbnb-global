@@ -75,6 +75,12 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/print-small-batch-posters-banners.html" \
          "$BASE/ko/guides/smarttok-grip-types-magsafe.html" \
          "$BASE/articles/korea-merch-bundle-packaging-moq.html" \
+         "$BASE/ko/guides/promotional-goods-price-moq.html" \
+         "$BASE/ko/guides/keyring-smarttok-hardware-parts.html" \
+         "$BASE/articles/vietnam-knit-vs-woven-apparel-oem.html" \
+         "$BASE/assets/guide-promo-goods-price.jpg" \
+         "$BASE/assets/guide-keyring-hardware.jpg" \
+         "$BASE/assets/guide-vietnam-knit-woven.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-form.jpg" \
          "$BASE/assets/guide-export-voucher-2027.jpg" \
          "$BASE/assets/guide-lightstick-oem.jpg" \
