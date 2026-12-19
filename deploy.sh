@@ -81,6 +81,12 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/office-stationery-promo-small-batch.html" \
          "$BASE/ko/guides/vietnam-cosmetics-renewal-customs.html" \
          "$BASE/articles/korea-promotional-goods-corporate-oem.html" \
+         "$BASE/ko/guides/goods-set-kitting-qc-checklist.html" \
+         "$BASE/ko/guides/export-packaging-carton-cushioning-oem.html" \
+         "$BASE/articles/korea-custom-notebooks-planners-oem.html" \
+         "$BASE/assets/guide-goods-set-kitting.jpg" \
+         "$BASE/assets/guide-export-packaging.jpg" \
+         "$BASE/assets/guide-korea-notebooks-oem.jpg" \
          "$BASE/assets/guide-office-stationery.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-renewal.jpg" \
          "$BASE/assets/guide-korea-promo-oem.jpg" \
