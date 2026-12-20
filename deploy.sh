@@ -84,9 +84,15 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/goods-set-kitting-qc-checklist.html" \
          "$BASE/ko/guides/export-packaging-carton-cushioning-oem.html" \
          "$BASE/articles/korea-custom-notebooks-planners-oem.html" \
+         "$BASE/ko/guides/custom-pen-namecard-envelope-oem.html" \
+         "$BASE/ko/guides/china-cny-production-schedule-oem.html" \
+         "$BASE/articles/korea-custom-packaging-box-sourcing.html" \
          "$BASE/assets/guide-goods-set-kitting.jpg" \
          "$BASE/assets/guide-export-packaging.jpg" \
          "$BASE/assets/guide-korea-notebooks-oem.jpg" \
+         "$BASE/assets/guide-pen-namecard-envelope.jpg" \
+         "$BASE/assets/guide-china-cny-schedule.jpg" \
+         "$BASE/assets/guide-korea-packaging-box.jpg" \
          "$BASE/assets/guide-office-stationery.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-renewal.jpg" \
          "$BASE/assets/guide-korea-promo-oem.jpg" \
