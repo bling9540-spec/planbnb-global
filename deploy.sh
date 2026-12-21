@@ -87,12 +87,18 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/custom-pen-namecard-envelope-oem.html" \
          "$BASE/ko/guides/china-cny-production-schedule-oem.html" \
          "$BASE/articles/korea-custom-packaging-box-sourcing.html" \
+         "$BASE/ko/guides/vietnam-cosmetics-distribution-advertising.html" \
+         "$BASE/ko/guides/1688-small-batch-sourcing-oem.html" \
+         "$BASE/articles/korea-cosmetic-eco-packaging-oem.html" \
          "$BASE/assets/guide-goods-set-kitting.jpg" \
          "$BASE/assets/guide-export-packaging.jpg" \
          "$BASE/assets/guide-korea-notebooks-oem.jpg" \
          "$BASE/assets/guide-pen-namecard-envelope.jpg" \
          "$BASE/assets/guide-china-cny-schedule.jpg" \
          "$BASE/assets/guide-korea-packaging-box.jpg" \
+         "$BASE/assets/guide-vietnam-cosmetics-advertising.jpg" \
+         "$BASE/assets/guide-1688-small-batch.jpg" \
+         "$BASE/assets/guide-korea-eco-packaging.jpg" \
          "$BASE/assets/guide-office-stationery.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-renewal.jpg" \
          "$BASE/assets/guide-korea-promo-oem.jpg" \
