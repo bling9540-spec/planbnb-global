@@ -96,6 +96,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/ecobag-pouch-fabric-goods-oem.html" \
          "$BASE/ko/guides/vietnam-cosmetics-customs-fta-guide.html" \
          "$BASE/articles/china-oem-aql-inspection-guide.html" \
+         "$BASE/ko/guides/tumbler-bottle-engraving-goods-oem.html" \
+         "$BASE/ko/guides/china-oem-defect-claim-return-refund.html" \
+         "$BASE/articles/k-beauty-us-retail-packaging-import-readiness.html" \
          "$BASE/assets/guide-goods-set-kitting.jpg" \
          "$BASE/assets/guide-export-packaging.jpg" \
          "$BASE/assets/guide-korea-notebooks-oem.jpg" \
@@ -111,6 +114,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/assets/guide-ecobag-pouch-goods.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-customs.jpg" \
          "$BASE/assets/guide-china-aql-inspection.jpg" \
+         "$BASE/assets/guide-tumbler-engraving.jpg" \
+         "$BASE/assets/guide-china-defect-claim.jpg" \
+         "$BASE/assets/guide-kbeauty-us-retail.jpg" \
          "$BASE/assets/guide-office-stationery.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-renewal.jpg" \
          "$BASE/assets/guide-korea-promo-oem.jpg" \
