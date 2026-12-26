@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K-Beauty US Retailer Onboarding — Line Review, Vendor Setup, EDI, GS1 Labels, Chargebacks &amp; 3PL | Plan B&amp;B</title>
+<meta name="description" content="A practical guide for K-beauty and beauty brands entering US retail: what a line review submission must answer, vendor setup (portals, insurance, item setup), GS1 company prefix, GTIN-14 and SSCC-18, GS1-128 carton labels, EDI 850, 855, 856, 810 and 997 with timing, retailer specifics for Walmart (Supplier One, Item 360, OTIF 90/98/95, 3% COGS, MABD, cosmetics protocol review), Target (Partners Online, VRS, Synergy), Ulta (EDI within 30 days, 855 in 2 business days, six compliance metrics) and Sephora (DED and MAP dispute portals, testers and gratis), Amazon Vendor Central versus Seller Central, 3PL and EDI provider setup, chargeback evidence packs and a 90-day onboarding calendar.">
+<meta name="keywords" content="K-beauty US retail onboarding, US retailer vendor setup, Walmart supplier onboarding, Walmart Item 360, Retail Link, Supplier One, Target Partners Online, Ulta vendor compliance, Sephora vendor onboarding, line review beauty brand, EDI 850 855 856 810, GS1 company prefix, GTIN-14, SSCC-18, GS1-128 carton label, OTIF Walmart, MABD, chargeback, vendor scorecard, ASN 856, 3PL, Amazon Vendor Central, beauty brand retail pitch">
+<meta name="theme-color" content="#12362e">
+<link rel="canonical" href="https://bling9540-spec.github.io/planbnb-global/articles/k-beauty-us-retailer-onboarding-edi-compliance.html">
+<link rel="alternate" hreflang="en" href="https://bling9540-spec.github.io/planbnb-global/articles/k-beauty-us-retailer-onboarding-edi-compliance.html">
+<link rel="alternate" hreflang="x-default" href="https://bling9540-spec.github.io/planbnb-global/articles/k-beauty-us-retailer-onboarding-edi-compliance.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://bling9540-spec.github.io/planbnb-global/articles/k-beauty-us-retailer-onboarding-edi-compliance.html">
+<meta property="og:site_name" content="Plan B&amp;B">
+<meta property="og:title" content="K-beauty US retailer onboarding: line review, vendor setup, EDI, GS1 labels, chargebacks and 3PL">
+<meta property="og:description" content="From the line review to the first purchase order: vendor setup, GS1 and SSCC labels, EDI 850/855/856/810, Walmart OTIF, Target, Ulta and Sephora compliance, chargebacks, 3PL and a 90-day calendar.">
+<meta property="og:image" content="https://bling9540-spec.github.io/planbnb-global/assets/guide-us-retailer-onboarding.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="K-beauty US retailer onboarding: line review, EDI, GS1 labels and chargebacks">
+<meta name="twitter:description" content="What a US beauty buyer asks at line review, what vendor setup requires, how EDI 850/855/856/810 and GS1-128 labels work, and how Walmart, Target, Ulta and Sephora score compliance.">
+<meta name="twitter:image" content="https://bling9540-spec.github.io/planbnb-global/assets/guide-us-retailer-onboarding.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2312362e'/%3E%3Ctext x='32' y='43' font-family='Helvetica,Arial,sans-serif' font-size='28' font-weight='700' fill='%23f6f1e7' text-anchor='middle'%3EPB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/guide.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="logo" href="../index.html" aria-label="Plan B&amp;B home">
+      <span class="logo-mark" aria-hidden="true">PB</span>
+      <span class="logo-txt"><b>Plan B&amp;B</b><span>Korea Sourcing &amp; OEM</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="../index.html">Home</a>
+      <a href="../index.html#categories">Categories</a>
+      <a href="../index.html#guides">Guides</a>
+      <a href="../index.html#how-it-works">How It Works</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      Menu
+    </button>
+    <a class="btn btn-primary btn-sm" href="../index.html#contact">Request Quote</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a><span class="sep">/</span>
+      <a href="../index.html#guides">Sourcing Guides</a><span class="sep">/</span>
+      <span>US Retailer Onboarding</span>
+    </nav>
+
+    <header class="art-head">
+      <span class="kicker">K-Beauty · US Retail · Line Review · Vendor Setup · EDI · GS1-128 · Chargebacks · 3PL</span>
+      <h1>K-beauty US retailer onboarding: line review, vendor setup, EDI, GS1 labels, chargebacks and 3PL</h1>
+      <p class="lede">Getting a buyer to say yes is the easy part; the next ninety days are where most K-beauty brands lose the margin they won. A US retailer will ask for a <b>sell sheet and margin at the line review</b>, a <b>GS1 company prefix and GTINs</b> before item setup, an <b>EDI connection with 850, 855, 856 and 810</b> before the first purchase order, a <b>GS1-128 carton label with a unique SSCC</b> on every case, and then it will score every shipment and deduct a chargeback when a document or a carton does not match. This guide walks that route in order: <b>the line review, vendor setup, GS1 identifiers, EDI documents, how Walmart, Target, Ulta and Sephora each run compliance, Amazon 1P versus 3P, the 3PL and EDI stack, chargeback disputes, and a 90-day calendar</b>.</p>
+      <div class="art-meta">
+        <span><b>Plan B&amp;B Sourcing Desk</b> · Korea, China &amp; Vietnam</span>
+        <span>Updated 26 December 2026</span>
+        <span>15 min read</span>
+      </div>
+      <figure class="art-figure">
+        <img src="../assets/guide-us-retailer-onboarding.jpg" alt="Flat-lay on ivory linen of a US retail onboarding desk: a sage shelf-ready display tray holding cream cosmetic cartons and a serum dropper bottle, a kraft master carton with a blank white shipping label and a barcode sticker, a handheld barcode scanner, a small thermal label printer with a blank 4x6 label, a clipboard with a blank purchase order form, packing tape, a tape measure, a calculator, a pallet corner and the edge of a laptop" width="1672" height="1115">
+        <figcaption>From line review to first PO: one item, one GTIN, one SSCC per carton, four EDI documents.</figcaption>
+      </figure>
+    </header>
+
+    <div class="art-layout">
+      <article class="art-body">
+
+        <div class="keyfacts">
+          <h4>The short version</h4>
+          <ul>
+            <li><b>The line review is a margin and logistics meeting.</b> A US beauty buyer decides from a one-page sell sheet: UPC, case pack, cost, suggested retail, margin to the retailer, and evidence of rate of sale. Bring your <b>EDI readiness and lead time</b> to the same meeting — supply capability is part of the “yes”.</li>
+            <li><b>Vendor setup starts with a GS1 company prefix.</b> Walmart requires a GS1 Company Prefix on the supplier application for resale suppliers. Items carry a <b>GTIN</b>; cases carry a <b>GTIN-14</b>; each pallet or carton label carries a unique <b>SSCC-18</b> under GS1-128.</li>
+            <li><b>Four EDI documents run the account:</b> <b>850</b> purchase order in, <b>855</b> acknowledgement out, <b>856</b> advance ship notice (ASN) out, <b>810</b> invoice out — plus <b>860</b> for PO changes and <b>997</b> functional acknowledgements. The ASN must reach the retailer <b>before the freight arrives</b> and must match the cartons exactly.</li>
+            <li><b>Retailers deduct by the case.</b> Walmart’s OTIF goals since February 2024 are reported as <b>90% on-time (prepaid), 98% collect-ready and 95% in-full</b>, with a <b>3% of COGS</b> fine on non-compliant cases. Ulta scores six metrics and requires EDI capability within 30 days of the vendor agreement.</li>
+            <li><b>For beauty, compliance review comes before the first PO.</b> Walmart requires National Brand and DSV cosmetics suppliers to complete a third-party <b>Cosmetic, Beauty and Personal Care Protocol Review</b> with an approved lab before initial business and annually after. FDA facility registration, MoCRA product listing and GMP evidence sit alongside it.</li>
+            <li><b>One wrong field becomes a chargeback.</b> The evidence pack for a dispute is timestamped EDI records, BOL, POD, packing list and carrier communication. Retailer scorecards refresh on a fixed cycle, so read them weekly and dispute inside the window.</li>
+          </ul>
+        </div>
+
+        <h2 id="sequence">1. The whole route in one table</h2>
+        <p>Onboarding a beauty brand into a US retailer is a sequence of gates. Each gate has an owner and an output, and most delays come from starting the next gate before the previous output exists.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Gate</th><th>What happens</th><th>Output you must hold</th></tr></thead>
+            <tbody>
+              <tr><td><b>1. Line review</b></td><td>Pitch to the buyer or category manager (in person, virtual or a submission portal)</td><td>One-page sell sheet, deck under ten slides, samples if welcomed</td></tr>
+              <tr><td><b>2. Terms</b></td><td>Prices, allowances, payment terms, exclusivity, testers, EDI requirement</td><td>Signed vendor agreement or purchase terms</td></tr>
+              <tr><td><b>3. Vendor setup</b></td><td>Portal registration, insurance certificate, banking/EFT, tax forms, contacts, compliance documents</td><td>Vendor number, portal access, remittance set up</td></tr>
+              <tr><td><b>4. Item setup</b></td><td>GTIN/UPC, dimensions, case pack, ingredient/label data, images, certifications</td><td>Item number live in the retailer’s item file</td></tr>
+              <tr><td><b>5. EDI enablement</b></td><td>Specifications, mapping, test transactions, 997 acknowledgements</td><td>850→855→856→810 tested end to end</td></tr>
+              <tr><td><b>6. First PO</b></td><td>850 arrives; 855 confirms quantity and price; production or stock pick</td><td>Accepted 855 inside the retailer’s window</td></tr>
+              <tr><td><b>7. Shipping</b></td><td>856 ASN before arrival; GS1-128 carton labels (SSCC-18); routing guide followed</td><td>ASN accepted; labels match cartons</td></tr>
+              <tr><td><b>8. Invoice &amp; payment</b></td><td>810 invoice after ASN; remittance 820; deductions appear</td><td>Three-way match: PO, ASN, invoice</td></tr>
+              <tr><td><b>9. Scorecard</b></td><td>On-time, in-full, ASN accuracy, label compliance tracked weekly</td><td>Review; disputes filed inside the window</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>If the brand is not yet registered with FDA, or has no MoCRA product listing or US agent, those are separate gates that sit beside steps 3–4 — they are covered in the <a href="k-beauty-us-retail-packaging-import-readiness.html">K-beauty US retail packaging and import readiness guide</a>.</p>
+
+        <h2 id="linereview">2. Line review — what a US beauty buyer needs on one page</h2>
+        <p>A line review is where the buyer rebuilds a category plan and decides whether your item takes shelf space from something else. Most buyers check the same five things: <b>does it fill a gap, what is the velocity, what is my margin, what promotional support is committed, and can the vendor actually supply it.</b></p>
+        <p>Most reviewers expect a submission in this order. Anything they cannot verify reads as decoration.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Slide or section</th><th>What it answers</th></tr></thead>
+            <tbody>
+              <tr><td>Who you are</td><td>One slide. A real business with a reason to exist — not a founder memoir.</td></tr>
+              <tr><td>Shopper and occasion</td><td>Who buys, when, and instead of what. Buyers stop here: is this their customer?</td></tr>
+              <tr><td>Range and proposal</td><td>The full line, then the specific items you want reviewed</td></tr>
+              <tr><td>Pricing architecture</td><td>Retail price per item and how the line ladders against the shelf</td></tr>
+              <tr><td>Margin to the retailer</td><td>Cost, SRP, margin % and margin dollars per unit, plus allowances</td></tr>
+              <tr><td>Competitive set</td><td>The items on their shelf today and where you sit</td></tr>
+              <tr><td>Evidence of demand</td><td>Rate of sale (units per store per week at comparable accounts), repeat purchase, reviews, search interest — <b>with source and period</b></td></tr>
+              <tr><td>What comes out</td><td>Which item you replace and why the category is better after</td></tr>
+              <tr><td>Promotion plan</td><td>Spend, timing and what it is meant to drive. Specific commitments only</td></tr>
+              <tr><td>Supply and logistics</td><td>Capacity, lead time, case pack, pallet build, <b>EDI status</b>, distribution readiness</td></tr>
+              <tr><td>The ask</td><td>Doors, placement, items and timing — a specific, small first yes</td></tr>
+              <tr><td>Appendix</td><td>Certifications, insurance, references, specifications</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><b>The one-page sell sheet</b> left with the buyer should carry your <b>UPC, case configuration, cost, SRP and retailer margin</b> at a glance. Keep the deck under ten slides and bring printed velocity data if you have accounts. Ask your broker or the buyer whether samples are welcome before bringing them.</p>
+        <p><b>Costs that appear after the yes.</b> Slotting fees (payment some retailers, especially in grocery, ask to place a new item), free fill (free product for the first shipment to each store), introductory discounts, promotional funding, tester and gratis units, markdowns and returns (RTV) all come out of the price ladder. Not every retailer charges slotting in beauty, and terms vary by retailer and category — ask early and build each into <b>your landed cost to the retailer’s shelf</b>.</p>
+
+        <h2 id="vendor-setup">3. Vendor setup — portals, insurance, item setup</h2>
+        <p>Each retailer calls its vendor portal something different, but the setup tasks are the same five. Find them in the vendor guide that comes with the agreement, not in blog posts — terms change inside the portal.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Retailer</th><th>Vendor portal / system</th><th>Notes seen in public vendor guidance</th></tr></thead>
+            <tbody>
+              <tr><td><b>Walmart / Sam’s Club</b></td><td>Supplier One, Retail Link, Item 360</td><td>GS1 Company Prefix on the supplier application; item creation in Item 360; OTIF scorecard and compliance billing inside supplier systems</td></tr>
+              <tr><td><b>Target</b></td><td>Partners Online (POL)</td><td>EDI specs, routing guides, item setup, compliance scorecards, dispute app (Synergy); EFT enrollment before first payment</td></tr>
+              <tr><td><b>Ulta Beauty</b></td><td>Vendor portal + OpenText for EDI trading-partner profile</td><td>EDI capable within 30 days of the vendor purchasing agreement; one-time EDI testing fee</td></tr>
+              <tr><td><b>Sephora</b></td><td>Vendor portal; Vendor Manual delivered after onboarding</td><td>Conditions of Doing Business, proof of insurance, product safety documents, ingredient disclosures, EDI capability (VAN or AS2)</td></tr>
+              <tr><td><b>Amazon (1P)</b></td><td>Vendor Central</td><td>POs and invoices over EDI; separate from Seller Central (3P)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><b>Legal entity and tax.</b> US retailers need your legal entity name, address, W-9 (US entity) or W-8BEN-E (foreign entity), and a remittance account in the same name. A Korean brand should set up the US entity and banking early.</li>
+          <li><b>Insurance.</b> A certificate of general liability insurance is standard. Sephora-focused vendor guides describe requirements in the range of <b>$5 million</b> with the retailer named as additional insured; amounts vary by retailer and program — confirm in your agreement.</li>
+          <li><b>Item setup data.</b> GTIN/UPC, item dimensions and weight, units per inner pack and case, case dimensions, pallet configuration, country of origin, ingredient list (for cosmetics), images, and any certification claims. Errors here cascade into ASN mismatches later.</li>
+          <li><b>Beauty compliance data.</b> Walmart’s cosmetics supplier requirements — facility disclosure, FDA facility registration (renewed every two years), MoCRA listing, GMP evidence, third-party protocol review — are item-specific and must be ready before the first PO, not after.</li>
+        </ul>
+
+        <h2 id="gs1">4. GS1 identifiers — company prefix, GTIN-14 and the SSCC-18 on every carton</h2>
+        <p>US retailers run on GS1 standards. A brand buys a <b>GS1 Company Prefix</b> (from GS1 US), which gives it a block of numbers to allocate GTINs. Walmart’s supplier requirements state that a GS1 Company Prefix is required on supplier application documents for resale suppliers.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Identifier</th><th>What it is</th><th>Where it goes</th></tr></thead>
+            <tbody>
+              <tr><td><b>GTIN-12 / UPC-A</b></td><td>The consumer unit code printed on the product</td><td>The each — bottle, carton, jar</td></tr>
+              <tr><td><b>GTIN-13 / EAN-13</b></td><td>13-digit GTIN, common outside North America</td><td>Units sold outside the US; accepted by many US systems</td></tr>
+              <tr><td><b>GTIN-14</b></td><td>Case code. The first digit is an <b>indicator digit 1–8</b> (9 is reserved for variable-measure items); the rest derives from the item reference</td><td>Outer case, display shipper, inner pack</td></tr>
+              <tr><td><b>SSCC-18</b></td><td>Serial Shipping Container Code — a unique 18-digit license plate for each logistics unit</td><td>On the <b>GS1-128</b> carton or pallet label, under application identifier (00), together with the AI giving 20 digits</td></tr>
+              <tr><td><b>GS1-128 label</b></td><td>The barcode symbology for the logistic label (typically 4 × 6 in)</td><td>One per carton (or pallet, per routing guide); contains GTIN, lot/batch and the SSCC</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><b>What a case label needs.</b> GS1 US guidance for case codes lists four core data elements: <b>GTIN, batch or serial number, brand owner or supplier name, and product name or description</b>. On a GS1-128 barcode the <b>GTIN must be in 14-digit format</b>; a random-weight item uses indicator digit 9. Retailers add their own requirements in the routing guide: label size, placement, quiet zones and a single label per carton.</p>
+        <ul>
+          <li><b>SSCC is allocated by the brand</b> from its own GS1 company prefix, sequentially and never reused. It is what the retailer’s receiving system scans against your EDI 856 ASN.</li>
+          <li><b>GS1-128 labels do not replace consumer UPCs</b> — the retail UPC stays on the product, the GS1-128 label on the carton.</li>
+          <li><b>Print quality matters.</b> Barcode grading and scan tests are cheap compared with a per-carton non-compliance charge. Test a printed label before the first shipment, not after.</li>
+        </ul>
+
+        <h2 id="edi">5. EDI — the four documents that run the account (plus two)</h2>
+        <p>EDI is the retailer’s ordering and receiving system talking to yours. In ANSI X12 — the standard US retailers use — six transaction sets cover most vendor accounts.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Document</th><th>Direction</th><th>What it does</th><th>Failure that costs money</th></tr></thead>
+            <tbody>
+              <tr><td><b>850</b> Purchase Order</td><td>Retailer → you</td><td>Item, quantity, price, ship-to DC, dates (Walmart MABD; Ulta RSD/RDD)</td><td>Not loaded into your system; quantity or price read wrong</td></tr>
+              <tr><td><b>855</b> PO Acknowledgment</td><td>You → retailer</td><td>Confirms receipt, accept/change/reject, short-ship notice</td><td>Late or missing 855; announcing full quantity then short-shipping</td></tr>
+              <tr><td><b>860</b> PO Change Request</td><td>Retailer → you</td><td>Quantity, date or price change on an open PO</td><td>Change not acknowledged</td></tr>
+              <tr><td><b>856</b> Advance Ship Notice (ASN)</td><td>You → retailer</td><td>Shipment, order, carton (SSCC-18) and item level detail; the retailer receives against it</td><td>Late ASN; quantity, carton count or DC that does not match the physical freight</td></tr>
+              <tr><td><b>810</b> Invoice</td><td>You → retailer</td><td>Requests payment; must reconcile to the 850 price and 856 quantity</td><td>Price or quantity variance; invoice sent before ASN</td></tr>
+              <tr><td><b>997</b> Functional Acknowledgment</td><td>Both ways</td><td>Confirms the document arrived and is structurally valid</td><td>Not automated; unacknowledged ASN treated as missing</td></tr>
+              <tr><td><b>820</b> Remittance</td><td>Retailer → you</td><td>Payment detail, including deductions</td><td>Deductions not reconciled</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><b>Timing rules that matter.</b> The ASN (856) must be transmitted <b>before the freight arrives</b> at the DC — several retailer guides say before the carrier departs or before the in-yard appointment, and Walmart-focused guides describe a window measured from carrier scan. A US retail guide for Ulta states that the <b>855 must be received within two business days of the 850</b> and that <b>only one ASN is allowed per PO, per delivery</b>. Target expects an ASN for 100% of POs and a 997 for every document received.</p>
+        <p><b>Connection.</b> Retailers exchange EDI over <b>AS2</b> or through a <b>VAN</b>, and each publishes its own implementation guide (version, segments, qualifiers) inside its vendor portal. Brands usually connect through a managed EDI provider (SPS Commerce, TrueCommerce, OpenText, Orderful and others) or build mapping in-house. A managed provider matters because retailer specifications change without notice — a mapping built on an old spec fails every PO until corrected.</p>
+
+        <h2 id="walmart">6. Walmart and Sam’s Club — OTIF, MABD, SQEP and the beauty protocol review</h2>
+        <p>Walmart’s compliance is split: <b>delivery performance</b> runs through the OTIF scorecard and <b>document, barcode, packaging and scheduling</b> issues run through a separate compliance program (SQEP), so a load can pass OTIF and still draw a fine.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Measure</th><th>Reported goal (since February 2024)</th><th>Fine (reported)</th></tr></thead>
+            <tbody>
+              <tr><td>On-time, prepaid (arrives inside the MABD window)</td><td><b>90%</b></td><td rowspan="3"><b>3% of COGS</b> on the cases that miss</td></tr>
+              <tr><td>On-time, collect (ready for Walmart’s carrier)</td><td><b>98%</b></td></tr>
+              <tr><td>In-full (cases received vs ordered, per PO line)</td><td><b>95%</b></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul>
+          <li><b>MABD (Must Arrive By Date)</b> closes the OTIF window. Arriving after it fails; arriving before the window can also be flagged (prepaid early delivery), and a delivery without a scheduled appointment is non-compliant. Third-party guidance cites a minimum of <b>72 hours</b> to schedule against MABD — the appointment is not a suggestion.</li>
+          <li><b>The thresholds are reported by trade press and vendor guides, not on a public Walmart page</b> — the scorecard and policy inside your supplier portal are the controlling source. Check them before promising a delivery date.</li>
+          <li><b>Beauty and personal care products.</b> Walmart’s Supplier Requirements for Cosmetics, Beauty and Personal Care specify that <b>National Brand and Direct Ship Vendor suppliers complete a third-party Cosmetic, Beauty and Personal Care Protocol Review with a Walmart-approved review lab before initial business and annually thereafter</b>. Private Brand and Direct Import suppliers undergo a full review and verification of all labeling artwork and need facility approval before production.</li>
+          <li><b>FDA and MoCRA.</b> All cosmetic products sold in the US must be made in FDA-registered facilities (renewed every two years) and, since 1 July 2024, listed with FDA; the responsible person lists the product annually. Walmart requires facility information to match the FDA FEI search portal and asks for GMP evidence — a certificate of conformance from the supplier for National Brand/DSV, and full third-party GMP audit reports for Private Brand/Direct Import.</li>
+        </ul>
+
+        <h2 id="target">7. Target — Partners Online, Vendor Ready Ship and Synergy</h2>
+        <ul>
+          <li><b>Partners Online (POL)</b> is the hub: EDI specifications, routing guides, item setup, compliance policy and scorecards. Target requires EDI for its vendors; the 850, 855, 860, 856, 810 and 997 flow as described above, with a <b>GS1-128 carton label carrying a unique SSCC</b> on every shipping unit.</li>
+          <li><b>Vendor Ready Ship (VRS)</b>: public summaries of Target’s compliance policy say shipments must be entered in VRS by <b>11 AM CT two business days before the requested pickup date</b>, and carriers must arrive inside the ship window. Always read the current Compliance Policy in POL → Library.</li>
+          <li><b>Deductions.</b> Target’s compliance metrics include fill rate, on-time ship, on-time arrival and EDI 856 ASN availability and accuracy. Third-party summaries put the deduction at a percentage of COGS on the offending units — 5% in a report on Target’s FY2022 policy and 3% in a 2026 summary — so confirm the current rate in POL.</li>
+          <li><b>Disputes.</b> Violations have a short life (two weeks in the FY2022 policy) before becoming chargebacks; exemption requests are made before deduction, and after that disputes go through Target’s <b>Synergy</b> app. Public guidance cites dispute windows of <b>three months for domestic POs and six months for import POs</b>.</li>
+        </ul>
+
+        <h2 id="ulta">8. Ulta Beauty — six metrics, an ASN per delivery, and a weekly scorecard</h2>
+        <p>Ulta’s compliance rules are detailed and public summaries are consistent. Treat them as a template for how any specialty beauty retailer scores a vendor.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Requirement (per Ulta vendor compliance guides)</th><th>Detail</th></tr></thead>
+            <tbody>
+              <tr><td><b>EDI</b></td><td>Capable within <b>30 days</b> of signing the Vendor Purchasing Agreement; transaction sets 810, 850, 855, 856, 860 (and 997); trading-partner profile and pricing agreement through OpenText</td></tr>
+              <tr><td><b>855 timing</b></td><td>Received within <b>2 business days</b> of the 850</td></tr>
+              <tr><td><b>ASN</b></td><td><b>One ASN per PO, per delivery</b> — PO, ASN, invoice and shipment aligned 1:1</td></tr>
+              <tr><td><b>Fill rate</b></td><td><b>100% fill rate</b> to the DC on the requested ship/delivery date; over-shipments can be refused or charged back</td></tr>
+              <tr><td><b>Six compliance categories</b></td><td>Shipping accuracy (856 ASN) · PO acknowledgement (855) · revised fill rate · inbound delivery · GS1-128 pallet and carton labeling · EDI 810 invoice</td></tr>
+              <tr><td><b>Tiers</b></td><td>Four performance tiers per metric: <b>Tier 0 = 98–100%</b>, Tier 1 = 95–97.9%, Tier 2 = 90–94.9%, Tier 3 = 89.9% and below</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>This is why the <b>855 answer and the final ASN must be honest</b>. Accept with changes or reject the line in the 855 if the shade is short; sending a full-quantity 855 and then short-shipping turns one metric into two failures.</p>
+
+        <h2 id="sephora">9. Sephora — the Vendor Manual, testers and two dispute portals</h2>
+        <ul>
+          <li><b>Onboarding</b> runs through the vendor portal after the buyer commits: signed Conditions of Doing Business, proof of insurance, product safety documentation, ingredient disclosures (if claiming Clean at Sephora), and EDI capability with a VAN or AS2 connection. The <b>Vendor Manual</b> — routing, carton and pallet specs, EDI specs, chargebacks — is delivered through the portal.</li>
+          <li><b>EDI stack</b>: 850, 856 and 810 at minimum; 855 in some categories; 997 both ways; 940/945 for drop-ship. ASNs must be submitted <b>before the freight arrives</b>, with SSCC-18 license plates that match the GS1-128 labels on the cartons.</li>
+          <li><b>Two dispute portals.</b> Deductions starting with the code <b>DED</b> (routing, labeling, ASN errors, EDI) are disputed in the <b>Capture Compliance Portal</b>. Invoice and shortage deductions (commonly the code <b>AP-IRR</b>), testers, damage, markdown and return-to-vendor charges go to the <b>MAP Chargeback Portal</b>. Disputing in the wrong portal fails.</li>
+          <li><b>Beauty specifics</b>: tester and gratis units should run on their own POs and cartons so they never mix with sellable cases; claims such as Clean at Sephora depend on a defined restricted list (parabens, phthalates, formaldehyde, SLS/SLES among others) — confirm the current list before printing it on a carton.</li>
+        </ul>
+
+        <h2 id="amazon">10. Amazon Vendor Central (1P) versus Seller Central (3P)</h2>
+        <p>Before any of this, most K-beauty brands start on Amazon <b>Seller Central (3P FBA)</b> because it needs no buyer. Amazon itself is a different account type: <b>Vendor Central (1P)</b>, where Amazon buys and resells, and the same EDI disciplines return — POs, confirmations, ASNs, invoices, chargebacks and shortage claims.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th></th><th>Seller Central (3P + FBA)</th><th>Vendor Central (1P)</th></tr></thead>
+            <tbody>
+              <tr><td>Who sells</td><td>You; Amazon fulfils</td><td>Amazon</td></tr>
+              <tr><td>Onboarding</td><td>Self-serve, days</td><td>Invitation; vendor manager</td></tr>
+              <tr><td>Order flow</td><td>Seller portal / API</td><td>EDI POs, ASN and invoices</td></tr>
+              <tr><td>Fee structure</td><td>Referral fee, FBA fulfilment fees</td><td>Net cost terms, co-op and deductions</td></tr>
+              <tr><td>Best first step</td><td>Build reviews and rate of sale — evidence for the retail line review</td><td>Once volume and ops are steady</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>FBA prep rules for beauty (poly bag thickness and suffocation warning, expiry dating, master carton requirements) are in the <a href="k-beauty-us-retail-packaging-import-readiness.html">US packaging guide</a>. The rate of sale you earn on Amazon is also the proof the retail buyer asks for at line review.</p>
+
+        <h2 id="3pl">11. 3PL and the EDI stack — who does what</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Partner</th><th>Job</th><th>What to agree in writing</th></tr></thead>
+            <tbody>
+              <tr><td><b>Importer of record / broker</b></td><td>Enter the goods (formal entry), duty, FDA entry data</td><td>Broker POA, bond, entry data fields (program code COS)</td></tr>
+              <tr><td><b>3PL warehouse</b></td><td>Receive, store, pick, pack to the retailer’s carton specs, print GS1-128 labels, load</td><td>Who generates SSCCs; how the 856 is sent; label print DPI; carton/pallet build; cut-off times</td></tr>
+              <tr><td><b>EDI provider</b></td><td>Maps 850/855/856/810 to each retailer’s spec</td><td>Testing fee, per-document fees, who owns 856 timing, alert for spec changes</td></tr>
+              <tr><td><b>Brand (you)</b></td><td>855 answers, item data, invoice, disputes, scorecard</td><td>Weekly scorecard review; deduction reconciliation</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A 3PL that is not EDI-integrated means someone re-keys the ASN — and re-keyed ASNs are the single most common source of chargebacks. Ask for a warehouse that sends the 856 from the actual pick/pack data and prints the SSCC at the time of labelling.</p>
+
+        <h2 id="chargebacks">12. Chargebacks — the evidence pack and the calendar</h2>
+        <p>Most deductions fall in six buckets: <b>late or missing ASN; ASN that does not match the cartons; late delivery or missed pickup window; label scan failure; invoice that does not reconcile; shortages</b> (visible, or concealed inside a case). The way out is not argument but a document pack.</p>
+        <ul>
+          <li><b>Evidence pack:</b> timestamped EDI transmission records (850 receipt, 855 send, 856 send and the retailer’s acknowledgement), the ASN, GS1-128 label image with SSCC, signed BOL, POD, packing list, carrier pickup and delivery records, and the relevant PO.</li>
+          <li><b>Timing:</b> read the scorecard weekly (Target’s SPMD summary is published Mondays; Ulta’s scorecard is reported to refresh weekly) and file or request an exemption before the deduction, inside the retailer’s window.</li>
+          <li><b>Root cause, not one-off:</b> if three ASNs failed the same way, fix the mapping or the label print, not just the dispute.</li>
+        </ul>
+
+        <h2 id="calendar">13. 90-day onboarding calendar and ten mistakes</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Weeks</th><th>What happens</th><th>Output</th></tr></thead>
+            <tbody>
+              <tr><td>0–2</td><td>Line review prep: sell sheet, margin model, velocity data, samples</td><td>Pitch deck under 10 slides, one-page sell sheet</td></tr>
+              <tr><td>2–4</td><td>Line review and terms; legal entity, insurance, W-8/W-9</td><td>Signed agreement; vendor number</td></tr>
+              <tr><td>4–6</td><td>GS1 company prefix, GTINs, item setup data; compliance documents (FDA facility registration, MoCRA listing, GMP evidence, third-party protocol review for Walmart)</td><td>Items submitted; compliance file complete</td></tr>
+              <tr><td>6–9</td><td>EDI provider testing: 850, 855, 856, 810, 997; label printing test with a scan check</td><td>End-to-end EDI test passed</td></tr>
+              <tr><td>9–11</td><td>First PO: 855 accepted; production or stock pick; ASN and GS1-128 labels</td><td>856 accepted; freight with labels</td></tr>
+              <tr><td>11–13</td><td>Delivery; 810 invoice; remittance and scorecard review</td><td>Payment; first scorecard read</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><b>Ten mistakes.</b> ① Pitching without margin and case pack. ② Buying UPCs from a reseller instead of a GS1 company prefix. ③ Item setup errors that later show up as ASN mismatches. ④ Sending the 856 after the freight arrives. ⑤ A full-quantity 855 followed by a short shipment. ⑥ One ASN for two deliveries. ⑦ Carton labels printed at low DPI or placed over a seam. ⑧ Testers and gratis mixed into sellable cartons. ⑨ Missing the exemption window because no one read the scorecard. ⑩ Treating beauty compliance documents as an afterthought — they gate the first PO.</p>
+
+        <div class="cta-band">
+          <div>
+            <h3>Planning a US retail launch from Korea?</h3>
+            <p>Send the product, quantity, retailer and target price to <a href="mailto:bling9540@naver.com">bling9540@naver.com</a> or call <b>+82 10-4762-8389</b>. Plan B&amp;B coordinates Korean, Chinese and Vietnamese manufacturing around your US retail specs — unit carton, case pack, GS1 labels, testers and the first order calendar.</p>
+          </div>
+          <a class="btn btn-primary" href="../index.html#contact">Request a quote</a>
+        </div>
+
+        <h2 id="faq">Frequently asked questions</h2>
+        <div class="faq">
+          <details open>
+            <summary>What does a US retailer want at a line review from a K-beauty brand?</summary>
+            <p>A one-page sell sheet and a short deck that answer: who the shopper is, what the range is, the retail price architecture, cost and margin to the retailer, the competitive set, evidence of rate of sale with source and period, what gets replaced, promotional support, supply and EDI readiness, and a specific ask. Buyers stop on shopper, competitive set and margin.</p>
+          </details>
+          <details>
+            <summary>Do I need a GS1 company prefix or can I buy UPCs?</summary>
+            <p>US retailers require a GS1 Company Prefix — Walmart states it is required on supplier application documents for resale suppliers. Buying UPCs from a reseller leaves the prefix registered to someone else and causes item setup and ASN problems. The prefix also allocates the GTIN-14 case codes and SSCC-18 numbers you need for shipping.</p>
+          </details>
+          <details>
+            <summary>What is the difference between a GTIN-14 and an SSCC-18?</summary>
+            <p>A GTIN-14 is the trade item code for the case (first digit is an indicator 1–8; 9 is for variable measure). An SSCC-18 is a unique license plate for one logistics unit — one carton or one pallet — printed on the GS1-128 label with application identifier (00). Retailers receive against the SSCC in your EDI 856 ASN.</p>
+          </details>
+          <details>
+            <summary>Which EDI documents do US retailers require?</summary>
+            <p>The core four are 850 (purchase order), 855 (PO acknowledgment), 856 (advance ship notice) and 810 (invoice), with 860 for PO changes and 997 functional acknowledgements. Ulta, for example, lists 810, 850, 855, 856 and 860; Sephora requires 850, 856 and 810 at minimum with 855 in some categories.</p>
+          </details>
+          <details>
+            <summary>When must the ASN (856) be sent?</summary>
+            <p>Before the freight arrives at the distribution centre — several retailer guides require it before the carrier departs or before the in-yard appointment. It must match the physical cartons, quantities, SSCC labels and destination DC exactly. Ulta allows only one ASN per PO per delivery.</p>
+          </details>
+          <details>
+            <summary>What is Walmart OTIF and how much is the fine?</summary>
+            <p>On-Time In-Full scores every inbound case against delivery window and fill. Since February 2024 the reported goals are 90% on-time for prepaid suppliers, 98% collect-ready and 95% in-full, with a fine of 3% of COGS on the cases that miss. Arriving after the Must Arrive By Date or early outside the window can both fail. Confirm your targets in your supplier portal.</p>
+          </details>
+          <details>
+            <summary>Can I ship K-beauty cosmetics to Walmart?</summary>
+            <p>Yes, but Walmart’s Cosmetics, Beauty and Personal Care supplier requirements apply: National Brand and DSV suppliers complete a third-party Cosmetic, Beauty and Personal Care Protocol Review with a Walmart-approved lab before initial business and annually after; products must be made in FDA-registered facilities (renewed every two years); products must be listed with FDA under MoCRA; and GMP evidence is required.</p>
+          </details>
+          <details>
+            <summary>How do chargeback disputes work?</summary>
+            <p>Read the scorecard weekly and act inside the retailer’s window. Evidence is timestamped EDI records, the ASN, label images with SSCC, signed BOL, POD, packing list and carrier records. Target disputes go through Synergy (public guidance cites three months for domestic POs and six months for import POs); Sephora splits DED compliance deductions (Capture Compliance Portal) from invoice and shortage deductions (MAP Chargeback Portal).</p>
+          </details>
+          <details>
+            <summary>Do I need a 3PL or Amazon FBA?</summary>
+            <p>FBA is the fastest way to start on Amazon Seller Central and builds the rate-of-sale evidence a retail buyer wants. Retail DCs, however, need cartons built to the retailer’s spec, GS1-128 labels with SSCC-18 and an 856 sent from actual pick/pack data — so most brands use an EDI-integrated 3PL for retail and FBA for DTC.</p>
+          </details>
+          <details>
+            <summary>Can Plan B&amp;B help prepare the first US retail order?</summary>
+            <p>Yes. Send the product, quantity, retailer and target price to bling9540@naver.com or call +82 10-4762-8389. Plan B&amp;B coordinates Korean, Chinese and Vietnamese production to your US retail specs — unit carton, shelf-ready packaging, case pack, tester units and the first-order calendar.</p>
+          </details>
+        </div>
+
+      </article>
+
+      <aside class="toc" aria-label="On this page">
+        <h4>On this page</h4>
+        <a href="#sequence">1. The whole route</a>
+        <a href="#linereview">2. Line review</a>
+        <a href="#vendor-setup">3. Vendor setup</a>
+        <a href="#gs1">4. GS1 &amp; SSCC labels</a>
+        <a href="#edi">5. EDI documents</a>
+        <a href="#walmart">6. Walmart &amp; Sam’s Club</a>
+        <a href="#target">7. Target</a>
+        <a href="#ulta">8. Ulta Beauty</a>
+        <a href="#sephora">9. Sephora</a>
+        <a href="#amazon">10. Amazon 1P vs 3P</a>
+        <a href="#3pl">11. 3PL &amp; EDI stack</a>
+        <a href="#chargebacks">12. Chargebacks</a>
+        <a href="#calendar">13. Calendar &amp; mistakes</a>
+        <a href="#faq">FAQ</a>
+        <div class="toc-cta">
+          <p>Product, quantity and retailer is enough to start.</p>
+          <a class="btn btn-primary" href="../index.html#contact">Request a quote</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="logo">
+          <span class="logo-mark" aria-hidden="true">PB</span>
+          <span class="logo-txt"><b>Plan B&amp;B</b><span>Korea Sourcing &amp; OEM</span></span>
+        </div>
+        <p>Korea-based sourcing and OEM agency for beauty, food, mobile accessories and apparel — with specific brand sourcing for buyers across Korea, China and Vietnam.</p>
+      </div>
+      <div class="foot-links">
+        <div class="foot-col">
+          <h4>Site</h4>
+          <a href="../index.html">Home</a>
+          <a href="../index.html#categories">Categories</a>
+          <a href="../index.html#guides">Sourcing Guides</a>
+          <a href="../index.html#contact">Request Quote</a>
+        </div>
+        <div class="foot-col">
+          <h4>Guides</h4>
+          <a href="import-from-korea-sourcing-agent-guide.html">Importing from Korea — Supplier, Incoterms &amp; Export Guide</a>
+          <a href="k-beauty-lipstick-perfume-devices-sourcing.html">Beauty, Lipstick &amp; Devices</a>
+          <a href="k-food-health-supplements-wholesale.html">K-Food &amp; Health Supplements</a>
+          <a href="k-food-supplement-export-labeling-oem.html">K-Food Export Labeling &amp; OEM</a>
+          <a href="korea-apparel-phone-cases-brand-sourcing.html">Apparel, Cases &amp; Brand Sourcing</a>
+          <a href="korea-phone-case-small-batch-oem.html">Small Batch Phone Case OEM</a>
+          <a href="korea-goods-small-batch-oem.html">Small Batch Goods OEM</a>
+          <a href="korea-merch-bundle-packaging-moq.html">Merch Bundles &amp; Retail Packaging</a>
+          <a href="korea-promotional-goods-corporate-oem.html">Promotional Goods &amp; Corporate Gifts</a>
+          <a href="korea-custom-notebooks-planners-oem.html">Custom Notebooks, Planners &amp; Stationery OEM</a>
+          <a href="korea-custom-packaging-box-sourcing.html">Custom Packaging Boxes, Sleeves &amp; Rigid Gift Boxes OEM</a>
+          <a href="korea-cosmetic-eco-packaging-oem.html">Cosmetic &amp; Eco Packaging OEM (PCR, Refill, Mono-material)</a>
+          <a href="k-beauty-cosmetic-labeling-pif-mocra.html">K-Beauty Cosmetic Labeling, PIF &amp; US MoCRA</a>
+          <a href="k-beauty-us-retail-packaging-import-readiness.html">K-Beauty US Retail Packaging &amp; Import Readiness</a>
+          <a href="china-oem-aql-inspection-guide.html">China OEM Quality Inspection, AQL &amp; Golden Samples</a>
+          <a href="earpearp-kbrand-collab-wholesale.html">K-Brand Collaboration Wholesale</a>
+          <a href="korea-cheering-towel-apparel-oem.html">Cheering Towel &amp; Apparel OEM</a>
+          <a href="vietnam-apparel-sewn-goods-oem.html">Vietnam Apparel &amp; Sewn Goods OEM</a>
+          <a href="vietnam-knit-vs-woven-apparel-oem.html">Vietnam Knit vs Woven Apparel OEM</a>
+          <a href="k-beauty-vietnam-registration-labeling.html">Vietnam Registration &amp; Labeling</a>
+        </div>
+        <div class="foot-col">
+          <h4>Contact</h4>
+          <a href="mailto:bling9540@naver.com">bling9540@naver.com</a>
+          <a href="tel:+821047628389">+82 10-4762-8389</a>
+          <a href="https://blog.naver.com/bling9540" target="_blank" rel="noopener">Korean Blog ↗</a>
+          <span>Korea · KST (GMT+9)</span>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© <span class="year">2026</span> Plan B&amp;B. All rights reserved.</span>
+      <span>US Retailer Onboarding · Line Review · Vendor Setup · EDI 850/855/856/810 · GS1-128 · OTIF · Chargebacks · 3PL</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var y=document.querySelectorAll(".year"); var yr=new Date().getFullYear();
+  y.forEach(function(e){e.textContent=yr;});
+  var nav=document.querySelector(".nav"), t=document.getElementById("navToggle"), l=document.getElementById("navLinks");
+  if(nav&&t&&l){
+    t.addEventListener("click",function(){var o=nav.classList.toggle("open");t.setAttribute("aria-expanded",o?"true":"false");});
+    l.addEventListener("click",function(e){if(e.target.closest("a")){nav.classList.remove("open");t.setAttribute("aria-expanded","false");}});
+    document.addEventListener("keydown",function(e){if(e.key==="Escape"){nav.classList.remove("open");t.setAttribute("aria-expanded","false");}});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "K-beauty US retailer onboarding: line review, vendor setup, EDI, GS1 labels, chargebacks and 3PL",
+      "description": "A practical guide for K-beauty and beauty brands entering US retail: the line review submission and one-page sell sheet, vendor setup (portals, insurance, item setup), GS1 company prefix, GTIN-14 and SSCC-18, GS1-128 carton labels, EDI 850, 855, 856, 810, 860 and 997 with timing, Walmart (Supplier One, Item 360, OTIF 90/98/95 with a 3% COGS fine, MABD, SQEP, third-party Cosmetic, Beauty and Personal Care Protocol Review, FDA facility registration and MoCRA listing), Target (Partners Online, Vendor Ready Ship, deductions, Synergy), Ulta (EDI within 30 days, 855 in 2 business days, one ASN per PO per delivery, six compliance categories, tiers), Sephora (Vendor Manual, DED and MAP dispute portals, testers and gratis), Amazon Vendor Central versus Seller Central, 3PL and EDI provider setup, chargeback evidence packs and a 90-day onboarding calendar.",
+      "image": "https://bling9540-spec.github.io/planbnb-global/assets/guide-us-retailer-onboarding.jpg",
+      "datePublished": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "inLanguage": "en",
+      "keywords": "K-beauty US retail onboarding, US retailer vendor setup, Walmart supplier onboarding, Walmart Item 360, Retail Link, Supplier One, Target Partners Online, Ulta vendor compliance, Sephora vendor onboarding, line review beauty brand, EDI 850 855 856 810, GS1 company prefix, GTIN-14, SSCC-18, GS1-128 carton label, OTIF Walmart, MABD, chargeback, vendor scorecard, ASN 856, 3PL, Amazon Vendor Central, beauty brand retail pitch",
+      "author": {"@type": "Organization", "name": "Plan B&B"},
+      "publisher": {"@type": "Organization", "name": "Plan B&B"},
+      "mainEntityOfPage": "https://bling9540-spec.github.io/planbnb-global/articles/k-beauty-us-retailer-onboarding-edi-compliance.html"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "What does a US retailer want at a line review from a K-beauty brand?", "acceptedAnswer": {"@type": "Answer", "text": "A one-page sell sheet and a short deck that answer: who the shopper is, what the range is, the retail price architecture, cost and margin to the retailer, the competitive set, evidence of rate of sale with source and period, what gets replaced, promotional support, supply and EDI readiness, and a specific ask. Buyers stop on shopper, competitive set and margin."}},
+        {"@type": "Question", "name": "Do I need a GS1 company prefix or can I buy UPCs?", "acceptedAnswer": {"@type": "Answer", "text": "US retailers require a GS1 Company Prefix — Walmart states it is required on supplier application documents for resale suppliers. Buying UPCs from a reseller leaves the prefix registered to someone else and causes item setup and ASN problems. The prefix also allocates the GTIN-14 case codes and SSCC-18 numbers you need for shipping."}},
+        {"@type": "Question", "name": "What is the difference between a GTIN-14 and an SSCC-18?", "acceptedAnswer": {"@type": "Answer", "text": "A GTIN-14 is the trade item code for the case (first digit is an indicator 1–8; 9 is for variable measure). An SSCC-18 is a unique license plate for one logistics unit — one carton or one pallet — printed on the GS1-128 label with application identifier (00). Retailers receive against the SSCC in your EDI 856 ASN."}},
+        {"@type": "Question", "name": "Which EDI documents do US retailers require?", "acceptedAnswer": {"@type": "Answer", "text": "The core four are 850 (purchase order), 855 (PO acknowledgment), 856 (advance ship notice) and 810 (invoice), with 860 for PO changes and 997 functional acknowledgements. Ulta, for example, lists 810, 850, 855, 856 and 860; Sephora requires 850, 856 and 810 at minimum with 855 in some categories."}},
+        {"@type": "Question", "name": "When must the ASN (856) be sent?", "acceptedAnswer": {"@type": "Answer", "text": "Before the freight arrives at the distribution centre — several retailer guides require it before the carrier departs or before the in-yard appointment. It must match the physical cartons, quantities, SSCC labels and destination DC exactly. Ulta allows only one ASN per PO per delivery."}},
+        {"@type": "Question", "name": "What is Walmart OTIF and how much is the fine?", "acceptedAnswer": {"@type": "Answer", "text": "On-Time In-Full scores every inbound case against delivery window and fill. Since February 2024 the reported goals are 90% on-time for prepaid suppliers, 98% collect-ready and 95% in-full, with a fine of 3% of COGS on the cases that miss. Arriving after the Must Arrive By Date or early outside the window can both fail. Confirm your targets in your supplier portal."}},
+        {"@type": "Question", "name": "Can I ship K-beauty cosmetics to Walmart?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but Walmart’s Cosmetics, Beauty and Personal Care supplier requirements apply: National Brand and DSV suppliers complete a third-party Cosmetic, Beauty and Personal Care Protocol Review with a Walmart-approved lab before initial business and annually after; products must be made in FDA-registered facilities (renewed every two years); products must be listed with FDA under MoCRA; and GMP evidence is required."}},
+        {"@type": "Question", "name": "How do chargeback disputes work?", "acceptedAnswer": {"@type": "Answer", "text": "Read the scorecard weekly and act inside the retailer’s window. Evidence is timestamped EDI records, the ASN, label images with SSCC, signed BOL, POD, packing list and carrier records. Target disputes go through Synergy (public guidance cites three months for domestic POs and six months for import POs); Sephora splits DED compliance deductions (Capture Compliance Portal) from invoice and shortage deductions (MAP Chargeback Portal)."}},
+        {"@type": "Question", "name": "Do I need a 3PL or Amazon FBA?", "acceptedAnswer": {"@type": "Answer", "text": "FBA is the fastest way to start on Amazon Seller Central and builds the rate-of-sale evidence a retail buyer wants. Retail DCs, however, need cartons built to the retailer’s spec, GS1-128 labels with SSCC-18 and an 856 sent from actual pick/pack data — so most brands use an EDI-integrated 3PL for retail and FBA for DTC."}},
+        {"@type": "Question", "name": "Can Plan B&B help prepare the first US retail order?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Send the product, quantity, retailer and target price to bling9540@naver.com or call +82 10-4762-8389. Plan B&B coordinates Korean, Chinese and Vietnamese production to your US retail specs — unit carton, shelf-ready packaging, case pack, tester units and the first-order calendar."}}
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>

@@ -102,6 +102,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/charger-cable-usb-pd-oem-kc.html" \
          "$BASE/ko/guides/china-oem-payment-remittance-vat-invoice.html" \
          "$BASE/articles/import-from-korea-sourcing-agent-guide.html" \
+         "$BASE/ko/guides/umbrella-parasol-promo-oem.html" \
+         "$BASE/ko/guides/eco-certification-fsc-grs-oeko-tex-oem.html" \
+         "$BASE/articles/k-beauty-us-retailer-onboarding-edi-compliance.html" \
          "$BASE/assets/guide-goods-set-kitting.jpg" \
          "$BASE/assets/guide-export-packaging.jpg" \
          "$BASE/assets/guide-korea-notebooks-oem.jpg" \
@@ -123,6 +126,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/assets/guide-charger-cable-oem.jpg" \
          "$BASE/assets/guide-china-remittance-vat.jpg" \
          "$BASE/assets/guide-import-from-korea.jpg" \
+         "$BASE/assets/guide-umbrella-oem.jpg" \
+         "$BASE/assets/guide-eco-certification.jpg" \
+         "$BASE/assets/guide-us-retailer-onboarding.jpg" \
          "$BASE/assets/guide-office-stationery.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-renewal.jpg" \
          "$BASE/assets/guide-korea-promo-oem.jpg" \
