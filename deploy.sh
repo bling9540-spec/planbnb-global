@@ -108,6 +108,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/ko/guides/mug-ceramic-glass-cup-promo-oem.html" \
          "$BASE/ko/guides/vietnam-cosmetics-decree-2027-management-number.html" \
          "$BASE/articles/k-brand-us-amazon-fba-tiktok-shop-fulfillment.html" \
+         "$BASE/ko/guides/middle-east-halal-export-certification.html" \
+         "$BASE/ko/guides/uflpa-eu-forced-labour-supply-chain.html" \
+         "$BASE/articles/k-brand-us-recall-returns-inventory-recovery.html" \
          "$BASE/assets/guide-goods-set-kitting.jpg" \
          "$BASE/assets/guide-export-packaging.jpg" \
          "$BASE/assets/guide-korea-notebooks-oem.jpg" \
@@ -135,6 +138,9 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/assets/guide-mug-ceramic-glass.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-decree.jpg" \
          "$BASE/assets/guide-amazon-tiktok-fulfillment.jpg" \
+         "$BASE/assets/guide-middle-east-halal.jpg" \
+         "$BASE/assets/guide-supply-chain-due-diligence.jpg" \
+         "$BASE/assets/guide-us-recall-returns.jpg" \
          "$BASE/assets/guide-office-stationery.jpg" \
          "$BASE/assets/guide-vietnam-cosmetics-renewal.jpg" \
          "$BASE/assets/guide-korea-promo-oem.jpg" \
