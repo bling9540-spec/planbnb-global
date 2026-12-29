@@ -158,6 +158,12 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/assets/guide-print-small-batch.jpg" \
          "$BASE/assets/guide-smarttok-grip.jpg" \
          "$BASE/assets/guide-merch-bundle.jpg" \
+         "$BASE/ko/guides/us-tariffs-customs-2027-korea.html" \
+         "$BASE/ko/guides/indonesia-bpom-malaysia-npra-cosmetics-registration.html" \
+         "$BASE/articles/korea-us-tariffs-2027-de-minimis-section-301.html" \
+         "$BASE/assets/guide-us-tariffs-2027.jpg" \
+         "$BASE/assets/guide-indonesia-malaysia-cosmetics.jpg" \
+         "$BASE/assets/guide-korea-us-tariff-2027.jpg" \
          "$BASE/sitemap.xml" "$BASE/robots.txt" \
          "$BASE/google6027a38653478b7c.html"; do
   echo "  $(curl -s -o /dev/null -w '%{http_code}' "$u")  $u"
