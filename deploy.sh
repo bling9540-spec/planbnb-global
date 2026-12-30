@@ -164,6 +164,12 @@ for u in "$BASE/" "$BASE/ko/" \
          "$BASE/assets/guide-us-tariffs-2027.jpg" \
          "$BASE/assets/guide-indonesia-malaysia-cosmetics.jpg" \
          "$BASE/assets/guide-korea-us-tariff-2027.jpg" \
+         "$BASE/ko/guides/awards-trophies-medals-oem.html" \
+         "$BASE/ko/guides/china-holidays-2027-production-calendar.html" \
+         "$BASE/articles/china-factory-holidays-2027-production-calendar.html" \
+         "$BASE/assets/guide-awards-trophies.jpg" \
+         "$BASE/assets/guide-china-holidays-2027.jpg" \
+         "$BASE/assets/guide-china-factory-holidays-2027.jpg" \
          "$BASE/sitemap.xml" "$BASE/robots.txt" \
          "$BASE/google6027a38653478b7c.html"; do
   echo "  $(curl -s -o /dev/null -w '%{http_code}' "$u")  $u"

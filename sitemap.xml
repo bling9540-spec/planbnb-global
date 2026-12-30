@@ -6,7 +6,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://bling9540-spec.github.io/planbnb-global/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://bling9540-spec.github.io/planbnb-global/ko/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bling9540-spec.github.io/planbnb-global/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -15,7 +15,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://bling9540-spec.github.io/planbnb-global/ko/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://bling9540-spec.github.io/planbnb-global/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://bling9540-spec.github.io/planbnb-global/"/>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -442,6 +442,24 @@
   <url>
     <loc>https://bling9540-spec.github.io/planbnb-global/articles/korea-us-tariffs-2027-de-minimis-section-301.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bling9540-spec.github.io/planbnb-global/ko/guides/awards-trophies-medals-oem.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bling9540-spec.github.io/planbnb-global/ko/guides/china-holidays-2027-production-calendar.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bling9540-spec.github.io/planbnb-global/articles/china-factory-holidays-2027-production-calendar.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
